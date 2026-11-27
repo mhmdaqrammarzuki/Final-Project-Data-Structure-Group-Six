@@ -1,7 +1,6 @@
 # Final Project Struktur Data - Kelompok 6
 # Sistem Manajemen & Pencarian Lokasi pada Toko Elektronik BINTANG
- 
----
+
  
 ## 1. Pembuka
  
@@ -15,7 +14,6 @@ Sistem yang kami buat berbasis Terminal/Command Line Interface (CLI) dan berfoku
  
 Kami menyadari bahwa proyek ini masih memiliki banyak kekurangan, baik dari segi fitur maupun dari segi pengembangan sistemnya. Oleh karena itu, kritik dan saran sangat diharapkan untuk perbaikan ke proyek ini ke depannya.
  
----
  
 ## 2. Anggota Kelompok
  
@@ -26,7 +24,6 @@ Kami menyadari bahwa proyek ini masih memiliki banyak kekurangan, baik dari segi
 | Nur Syalsabila Oktavia R | 250210500024 | Linked List (riwayat aktivitas), Binary Search, Linear Search |
 | Ade Irmawati | 250210500017 | Binary Search Tree (antrean servis pelanggan) |
  
----
  
 ## 3. Latar Belakang
  
@@ -47,13 +44,11 @@ Dengan memanfaatkan berbagai struktur data, sistem yang dibangun bertujuan menun
 - **Binary Search** untuk pencarian produk berdasarkan ID
 - **Linear Search** untuk pencarian produk berdasarkan nama
 
----
- 
+
 ## 4. Rancangan Sistem
  
 Sistem dirancang dalam bentuk menu berbasis CLI sebagai berikut:
  
-```
 ===================================
 Toko Elektronik & Aksesoris BINTANG
 ===================================
@@ -71,7 +66,6 @@ Toko Elektronik & Aksesoris BINTANG
 12. Panggil antrean servis
 13. Tampilkan antrean servis
 0.  Keluar
-```
  
 Penjelasan tiap menu beserta struktur data yang digunakan:
 
@@ -89,13 +83,11 @@ Penjelasan tiap menu beserta struktur data yang digunakan:
 - **Panggil antrean servis** — Memanggil dan mengeluarkan pelanggan pertama dari antrean. Menggunakan **Queue**.
 - **Tampilkan antrean servis** — Menampilkan seluruh pelanggan yang sedang berada dalam antrean tanpa menghapus data. Menggunakan **Queue**.
 
----
 
 ## 5. Denah Graf Rak
 
 Toko memiliki 12 node yang terdiri dari satu pintu masuk dan 11 rak berlabel A–K. Konektivitas antar rak direpresentasikan sebagai adjacency matrix berikut:
 
-```
 Node : PINTU, A, B, C, D, E, F, G, H, I, J, K
 
 Koneksi:
@@ -110,12 +102,9 @@ Koneksi:
   H     ↔ G, I
   I     ↔ C, D, F, G, H
   J     ↔ D, E
-  K     ↔ PINTU, A
-```
 
 Pencarian rute dari pintu masuk ke rak tujuan dilakukan menggunakan algoritma BFS sehingga jalur yang ditemukan adalah jalur dengan jumlah langkah paling sedikit.
 
----
  
 ## 6. Penutup
  
